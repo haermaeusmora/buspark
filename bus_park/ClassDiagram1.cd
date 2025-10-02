@@ -1,0 +1,212 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="bus_park.BrandForm" Collapsed="true">
+    <Position X="2.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BBAAAAAAACQAAAABCACAAAgCAAAIAAAAAAAAACAQAAA=</HashCode>
+      <FileName>BrandForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.BusForm" Collapsed="true">
+    <Position X="7.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BhEAAAEIACAAAAAAKASAICgjAAAAAAAAABAAAAAQAAA=</HashCode>
+      <FileName>BusForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.DriverForm" Collapsed="true">
+    <Position X="4" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BBAAAAEAACQAABIACACAICgCQAAIgAAAACAAAAAAAAA=</HashCode>
+      <FileName>DriverForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.FuelTypeForm" Collapsed="true">
+    <Position X="9.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BBAAAAAAAKQAAAAAKACAAAgCAAAIAACAAAAAACAAAAA=</HashCode>
+      <FileName>FuelTypeForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.MainForm" Collapsed="true">
+    <Position X="2.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACIAhkAASIEBAQKKBSAJChCAAMAAAAAGkAAAAYQSQE=</HashCode>
+      <FileName>MainForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.ProfessionForm" Collapsed="true">
+    <Position X="5.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BBAAAAEAACQAAAAACACCAAgCAAAIAAAAAAAAACAAAAA=</HashCode>
+      <FileName>ProfessionForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Program" Collapsed="true">
+    <Position X="9.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>Program.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.RouteForm" Collapsed="true">
+    <Position X="4" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BBIACAAAAGQAAAAACACABAgCAAAIAAAAAAAAACAAAAA=</HashCode>
+      <FileName>RouteForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.TransportationForm" Collapsed="true">
+    <Position X="0.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BBAAAAEAASQAAAIACACQBCgCAAAIAAAAAAAAACBAAQA=</HashCode>
+      <FileName>TransportationForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.VehicleTypeForm" Collapsed="true">
+    <Position X="5.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BBAAAAAAACQAAAAACASAAAgCAAAIAAAAAAAEACAAAAA=</HashCode>
+      <FileName>VehicleTypeForm.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Context.busparkContext" Collapsed="true">
+    <Position X="9.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAQAQAAAAAAAEAAAAAAUAAAAAAAEAAAAAADAgQ=</HashCode>
+      <FileName>Context\busparkContext.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Models.Brand" Collapsed="true">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAgA=</HashCode>
+      <FileName>Models\Brand.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Models.Bus" Collapsed="true">
+    <Position X="5.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAACAEAEAAAAAAAAAAAAAAEAAAgAAAAAEAgAAQATAAQ=</HashCode>
+      <FileName>Models\Bus.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Models.Driver" Collapsed="true">
+    <Position X="2.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAICAEAAAAAAAAAAAAAQEAAABAAAAAAAAAAgAAABAAg=</HashCode>
+      <FileName>Models\Driver.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Models.FuelType" Collapsed="true">
+    <Position X="7.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAQAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAgA=</HashCode>
+      <FileName>Models\FuelType.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Models.Profession" Collapsed="true">
+    <Position X="4" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAACAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Profession.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Models.Route" Collapsed="true">
+    <Position X="2.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAARAAAAIAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>Models\Route.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Models.Transportation" Collapsed="true">
+    <Position X="9.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAICAAAABAAAAAAAAEAAAAAABAAAAAABAAAAAAAAAAI=</HashCode>
+      <FileName>Models\Transportation.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Models.VehicleType" Collapsed="true">
+    <Position X="4" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAgA=</HashCode>
+      <FileName>Models\VehicleType.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Properties.Resources" Collapsed="true">
+    <Position X="0.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAABEAAAAQAAAAAAAAAAAAAAAIA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Properties.Settings" Collapsed="true">
+    <Position X="7.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAIAAAAAABAAAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Services.BrandService" Collapsed="true">
+    <Position X="4" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AMAAAAAAAAAABAAAAAAAAAAAAAAAAAQAAAAAACAAAQA=</HashCode>
+      <FileName>Services\BrandService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Services.BusService" Collapsed="true">
+    <Position X="0.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AADAAAAAAAAABAAAAAAAAAAEQEAAAEgAAAAAAGAAAAA=</HashCode>
+      <FileName>Services\BusService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Services.DriverService" Collapsed="true">
+    <Position X="5.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAAgAAEBAIAAAgAABAAAAABAAAQAAAAAAAAAAA=</HashCode>
+      <FileName>Services\DriverService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Services.FuelTypeService" Collapsed="true">
+    <Position X="0.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQAAAAABAQAAAAAAAAAAIAAAgAAEAAAAAAAAAA=</HashCode>
+      <FileName>Services\FuelTypeService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Services.ProfessionService" Collapsed="true">
+    <Position X="7.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAQAAAAAABAAAAAAgAAIAAAAAAAgAAAQAAAAAAAA=</HashCode>
+      <FileName>Services\ProfessionService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Services.RouteService" Collapsed="true">
+    <Position X="5.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAIAAAAAAABAAAAUAAAgAAAAEAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Services\RouteService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Services.TransportationService" Collapsed="true">
+    <Position X="2.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABAABAAAAAhAAAAIAAAAAAAACBAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Services\TransportationService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="bus_park.Services.VehicleTypeService" Collapsed="true">
+    <Position X="7.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAABAAQAAABAAgAAAAAAAAAgAAAAAAAgAA=</HashCode>
+      <FileName>Services\VehicleTypeService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Enum Name="bus_park.Models.BusStatus" Collapsed="true">
+    <Position X="0.5" Y="5.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAEAAAAAAAAAAAQAAAgQAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Bus.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
